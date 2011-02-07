@@ -2,6 +2,7 @@ Postal provides an EmailService class that handles creating and sending emails. 
 ```c#
 interface IEmailService {
   void Send(Email email);
+  System.Threading.Tasks.Task SendAsync(Email email);
   System.Net.Mail.MailMessage CreateMailMessage(Email email);
 }
 ```
@@ -22,6 +23,15 @@ public class ExampleController : Controller {
     dynamic email = new Email("Example");
     email.Message = message;
     emailService.Send(message);
+  }
+
+  // You don't have to call Send, you can just get the System.Net.MailMessage.
+  public void Process() {
+    dynamic email = new Email("AnotherExample");
+    using (var message = emailService.CreateMailMessage(email)) {
+      DoStufWithMessage(message);
+      SendMessageWithMyOwnGateway(message);
+    }
   }
 }
 ```

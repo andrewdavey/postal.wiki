@@ -5,3 +5,4 @@
 * [[Strongly Typed Email Data]] - Don't like dynamic, no problem.
 * [[Attachments]] - Add attachments to emails.
 * [[Headers]] - Headers like Bcc and CC can have multiple values.
+* [[Postal in non web scenario]] - Postal will work from a console application and Windows service.

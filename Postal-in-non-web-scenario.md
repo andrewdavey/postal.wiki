@@ -25,3 +25,8 @@ class Program
     }
 }
 ```
+
+## Limitations
+
+* Layouts are not supported by RazorEngine yet. So you cannot use layouts for your email views.
+* In your email views, you MUST use `Model` and not `ViewBag`. RazorEngine only supports `Model`.

@@ -22,7 +22,7 @@ public class ExampleController : Controller {
   public void Send(string message) {
     dynamic email = new Email("Example");
     email.Message = message;
-    emailService.Send(message);
+    emailService.Send(email);
   }
 
   // You don't have to call Send, you can just get the System.Net.MailMessage.

@@ -18,7 +18,7 @@ Create the text view. Note the naming convention: Example.cshtml -> Example.Text
 ```text
 Content-Type: text/plain
 
-Hello @Viewbag.PersonName,
+Hello @ViewBag.PersonName,
 This is a message
 ```
 

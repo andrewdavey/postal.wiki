@@ -4,6 +4,7 @@ You want to send an email that includes both rich HTML and plain text versions? 
 Create the main view. This will have the headers and reference the views to use.
 
 **~\Views\Emails\Example.cshtml:**
+
 ```text
 To: test@test.com
 From: example@test.com
@@ -15,6 +16,7 @@ Views: Text, Html
 Create the text view. Note the naming convention: Example.cshtml -> Example.Text.cshtml
 
 **~\Views\Emails\Example.Text.cshtml**
+
 ```text
 Content-Type: text/plain
 
@@ -28,6 +30,7 @@ You must specify a single Content-Type header.
 Create the HTML view, also with a single Content-Type header.
 
 **~\Views\Email\Example.Html.cshtml**
+
 ```html
 Content-Type: text/html
 

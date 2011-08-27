@@ -1,6 +1,7 @@
 Not everyone likes using dynamic objects, maybe they like the intellisense too much. Whatever the reason, Postal lets you strongly type your email data if you need to.
 
 Step 1 - Define a class that inherits from Email
+
 ```c#
 namespace App.Models {
   public class ExampleEmail : Email {
@@ -11,6 +12,7 @@ namespace App.Models {
 ```
 
 Step 2 - Use that class!
+
 ```c#
 public void Send() {
   var email = new ExampleEmail {
@@ -23,6 +25,7 @@ public void Send() {
 
 Step 3 - Create a view that uses your model.
 The name of the view is based on the class name. So ExampleEmail requires a view called "Example.cshtml"
+
 ```text
 @model App.Models.ExampleEmail
 To: @Model.To

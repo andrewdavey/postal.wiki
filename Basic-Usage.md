@@ -26,14 +26,14 @@ In your project's "Views" folder, create a folder called "Emails".
 
 ## Step 3
 Create a new view in ~\Views\Emails called "Example.cshtml". The name of the view matches the "Example" string we passed to the Email constructor.
-```text
-To: @ViewBag.To
-From: postal@myapp.com
-Subject: An example message
 
-Hello,
-The message is: @ViewBag.Message
-```
+    To: @ViewBag.To
+    From: postal@myapp.com
+    Subject: An example message
+
+    Hello,
+    The message is: @ViewBag.Message
+
 ## Step 4
 Edit your web.config. Postal uses the built-in SmtpClient of .NET, so the usual config section is used. This example will save emails to disk, rather than sending, this is great for testing purposes.
 ```xml

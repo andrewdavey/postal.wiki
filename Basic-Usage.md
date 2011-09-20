@@ -1,25 +1,23 @@
 ## Step 1
 Make your controller and action look something like this. Note that Email is assigned to a *dynamic* object, so we can stuff any data we like into it.
-```c#
-using Postal;
 
-namespace App.Controllers {
+    using Postal;
 
-public class ExampleController : Controller
-{
-    public ActionResult Send(string message)
-    {
-        dynamic email = new Email("Example");
-        email.To = "test@example.com";
-        email.Message = message;
-        email.Send();
+    namespace App.Controllers {
 
-        return RedirectToAction("Sent");
+        public class ExampleController : Controller
+        {
+            public ActionResult Send(string message)
+            {
+                dynamic email = new Email("Example");
+                email.To = "test@example.com";
+                email.Message = message;
+                email.Send();
+
+                return RedirectToAction("Sent");
+            }
+        }
     }
-}
-
-}
-```
 
 ## Step 2
 In your project's "Views" folder, create a folder called "Emails".

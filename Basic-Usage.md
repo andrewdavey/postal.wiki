@@ -34,16 +34,15 @@ Create a new view in ~\Views\Emails called "Example.cshtml". The name of the vie
 
 ## Step 4
 Edit your web.config. Postal uses the built-in SmtpClient of .NET, so the usual config section is used. This example will save emails to disk, rather than sending, this is great for testing purposes.
-```xml
-<system.net>
-    <mailSettings>
-        <smtp deliveryMethod="SpecifiedPickupDirectory">
-            <specifiedPickupDirectory pickupDirectoryLocation="c:\email"/>
-            <network host="localhost"/>
-        </smtp>
-    </mailSettings>
-</system.net>
-```
+
+    <system.net>
+        <mailSettings>
+            <smtp deliveryMethod="SpecifiedPickupDirectory">
+                <specifiedPickupDirectory pickupDirectoryLocation="c:\email"/>
+                <network host="localhost"/>
+            </smtp>
+        </mailSettings>
+    </system.net>
 
 ## Important Notes
 * We're using the dynamic ViewBag object in the view to access our email data.

@@ -48,3 +48,9 @@ Edit your web.config. Postal uses the built-in SmtpClient of .NET, so the usual 
 * We're using the dynamic ViewBag object in the view to access our email data.
 * The email 'headers' are in the view.
 * There must be a blank line between the headers and the body.
+* The Layout property for the email views should probably be null, or at least not that used by your actual web page views. Create a file called `~/Views/Emails/_ViewStart.cshtml` (This file is included in the Postal nuget package) to override the Layout for all email views:
+
+```
+@{ Layout = null; }
+```
+

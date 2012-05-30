@@ -1,4 +1,5 @@
 Postal provides an EmailService class that handles creating and sending emails. It implements the following interface.
+
 ```c#
 interface IEmailService {
   void Send(Email email);
@@ -10,6 +11,7 @@ interface IEmailService {
 The Email object has a Send method that uses the EmailService class to send itself. However, you can use the EmailService class directly. Do this when you want to just create the MailMessage object, without sending it; or if you want to mock out the sending of email in your controller.
 
 ## Example
+
 ```c#
 public class ExampleController : Controller {
   // Imagine we're using a funky IoC container to inject the email service instance.

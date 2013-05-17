@@ -18,7 +18,7 @@ Create the text view. Note the naming convention: Example.cshtml -> Example.Text
 **~\Views\Emails\Example.Text.cshtml**
 
 ```text
-Content-Type: text/plain
+Content-Type: text/plain; charset=utf-8
 
 Hello @ViewBag.PersonName,
 This is a message
@@ -32,7 +32,7 @@ Create the HTML view, also with a single Content-Type header.
 **~\Views\Email\Example.Html.cshtml**
 
 ```html
-Content-Type: text/html
+Content-Type: text/html; charset=utf-8
 
 <html>
   <body>

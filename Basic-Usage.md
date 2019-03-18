@@ -25,7 +25,7 @@ In your project's "Views" folder, create a folder called "Emails".
 ## Step 3
 Create a new view in ~\Views\Emails called "Example.cshtml". The name of the view matches the "Example" string we passed to the Email constructor.
 
-    To: @ViewBag.To
+    To: @Html.Raw(ViewBag.To)
     From: postal@myapp.com
     Subject: An example message
 

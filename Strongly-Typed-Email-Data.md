@@ -28,7 +28,7 @@ The name of the view is based on the class name. So ExampleEmail requires a view
 
 ```text
 @model App.Models.ExampleEmail
-To: @Model.To
+To: @Html.Raw(Model.To)
 From: postal@example.com
 Subject: Example
 
